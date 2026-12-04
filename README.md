@@ -134,8 +134,8 @@ footer{text-align:center;color:#778;margin:25px}
 // নিজের Project URL ও Publishable Key বসান
 // ======================================
 
-const SUPABASE_URL = "YOUR_PROJECT_URL";
-const SUPABASE_PUBLISHABLE_KEY = "YOUR_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://ujwvowobpgkfosekmqvz.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_JqayXOvt2IlCrdEezNDirw_lLtT--R3";
 
 const { createClient } = supabase;
 
@@ -315,5 +315,3 @@ updateForm();
 </script>
 </body>
 </html>
-const SUPABASE_URL = "[https://ujwvowobpgkfosekmqvz.supabase.c";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_JqayXOvt2IlCrdEezNDirw_lLtT--R3";
