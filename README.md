@@ -315,5 +315,5 @@ updateForm();
 </script>
 </body>
 </html>
-const SUPABASE_URL = "(https://ujwvowobpgkfosekmqvz.supabase.co)";
+const SUPABASE_URL = "[https://ujwvowobpgkfosekmqvz.supabase.c";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_JqayXOvt2IlCrdEezNDirw_lLtT--R3";
